@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w36-xm-tpd006-double-front-doors/sitemap.xml
